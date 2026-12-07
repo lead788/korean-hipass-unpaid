@@ -1,0 +1,53 @@
+{
+  "name": "korean-hipass-unpaid",
+  "version": "1.0.0",
+  "description": "하이패스 통행료 미납 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean Hi-Pass toll account has unpaid balances.",
+  "keywords": [
+    "korean",
+    "korea",
+    "hipass",
+    "unpaid-toll",
+    "toll-check",
+    "하이패스",
+    "하이패스미납",
+    "통행료미납",
+    "미납조회",
+    "렌터카",
+    "차량관리",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/hipass_unpaid?utm_source=npm&utm_medium=lib&utm_campaign=korean-hipass-unpaid",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-hipass-unpaid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-hipass-unpaid/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
