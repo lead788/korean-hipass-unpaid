@@ -1,7 +1,7 @@
 {
   "name": "korean-hipass-unpaid",
-  "version": "1.0.2",
-  "description": "하이패스 통행료 미납 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean Hi-Pass toll account has unpaid balances.",
+  "version": "1.0.3",
+  "description": "하이패스 통행료 미납 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean Hi-Pass toll account has unpaid balances. | checkHipassUnpaid() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
